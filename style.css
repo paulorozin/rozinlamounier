@@ -1079,3 +1079,22 @@ a:hover {
     position: static;
   }
 }
+
+
+/* --- Artigos técnicos: leitura editorial --- */
+.rl-article .page-hero { padding-bottom: 2.5rem; }
+.rl-article .page-hero h1 { max-width: 900px; }
+.rl-article-content { max-width: 850px; }
+.rl-article-content p, .rl-article-content li { line-height: 1.75; }
+.rl-article-content h2 { margin-top: 2.4rem; font-size: clamp(1.45rem, 2.5vw, 1.9rem); }
+.rl-article-content h3 { margin-top: 1.7rem; }
+.rl-article-content ul, .rl-article-content ol { margin: 1rem 0 1.5rem 1.4rem; }
+.rl-article-content li { margin-bottom: .55rem; }
+.rl-article-content blockquote { margin: 1.5rem 0; padding: 1rem 1.25rem; border-left: 3px solid var(--rl-green); background: var(--rl-bg-alt); }
+.rl-article-content a { color: var(--rl-green); text-decoration: underline; text-underline-offset: 3px; }
+.article-references { max-width: 850px; margin: 0 auto 3rem; padding: 1.5rem 24px; border-top: 1px solid var(--rl-border-light); }
+.article-references h2 { font-size: 1.15rem; margin-bottom: .8rem; }
+.article-references ul { margin-left: 1.2rem; }
+.article-references li { margin-bottom: .45rem; font-size: .9rem; }
+.rl-article-cta { max-width: 850px; }
+.rl-article-cta .btn { margin: .4rem .5rem .4rem 0; }
