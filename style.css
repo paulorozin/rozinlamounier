@@ -1103,6 +1103,25 @@ a:hover {
   color: var(--rl-text);
 }
 
+.contact-legal {
+  margin-top: 3rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--rl-border-light);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  text-align: center;
+  color: var(--rl-text-muted);
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.contact-legal span:first-child {
+  color: var(--rl-black);
+  font-weight: 600;
+}
+
 .related-links-strip {
   display: flex;
   flex-wrap: wrap;
