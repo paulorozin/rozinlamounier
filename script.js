@@ -1,0 +1,1 @@
+(function(){const toggleBtn=document.getElementById('mobile-toggle');const mobileNav=document.getElementById('mobile-nav');if(toggleBtn&&mobileNav){toggleBtn.addEventListener('click',function(){const isOpen=mobileNav.classList.toggle('is-open');toggleBtn.setAttribute('aria-expanded',isOpen);document.body.style.overflow=isOpen?'hidden':'';});}})();
