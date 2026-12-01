@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artigos e Conteúdos Técnicos | Rozin &amp; Lamounier</title>
+  <meta name="description" content="Conteúdos técnicos sobre engenharia elétrica, perícias, assistência técnica judicial, danos elétricos e crédito de ICMS." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://rozinlamounier.com.br/artigos.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Artigos e Conteúdos Técnicos | Rozin & Lamounier" />
+  <meta property="og:description" content="Análises, orientações e conteúdos técnicos sobre engenharia, perícias, laudos e questões relacionadas à atuação profissional." />
+  <meta property="og:url" content="https://rozinlamounier.com.br/artigos.html" />
+  <meta property="og:site_name" content="Rozin & Lamounier" />
+  <meta property="og:image" content="https://rozinlamounier.com.br/logo.png" />
+
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+
+  <!-- Tipografia Inter & Design System -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://rozinlamounier.com.br/artigos.html#webpage",
+        "url": "https://rozinlamounier.com.br/artigos.html",
+        "name": "Artigos e Conteúdos Técnicos | Rozin & Lamounier",
+        "description": "Índice editorial de conteúdos técnicos sobre perícias de engenharia, assistência técnica judicial, laudos de danos elétricos e crédito de ICMS.",
+        "isPartOf": { "@id": "https://rozinlamounier.com.br/#organization" },
+        "inLanguage": "pt-BR"
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* Estilos locais específicos para a listagem e filtros editoriais de artigos.html */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 2.5rem;
+    }
+
+    .filter-btn {
+      background: transparent;
+      border: 1px solid var(--rl-border-medium);
+      color: var(--rl-text);
+      padding: 8px 18px;
+      border-radius: var(--radius-pill);
+      font-family: var(--font-family-base);
+      font-size: 0.875rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all var(--transition-fast);
+    }
+
+    .filter-btn:hover {
+      border-color: var(--rl-green);
+      color: var(--rl-green);
+    }
+
+    .filter-btn.is-active {
+      background-color: var(--rl-green);
+      border-color: var(--rl-green);
+      color: #FFFFFF;
+    }
+
+    .article-list-editorial {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--rl-border-light);
+    }
+
+    .article-row {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 24px;
+      padding: 28px 16px;
+      border-bottom: 1px solid var(--rl-border-light);
+      border-left: 2px solid transparent;
+      transition: background-color var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    .article-row:hover {
+      background-color: var(--rl-bg-alt);
+      border-left-color: var(--rl-green);
+    }
+
+    .article-row[hidden] {
+      display: none;
+    }
+
+    .article-row-cat {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--rl-green);
+      padding-top: 4px;
+    }
+
+    .article-row-content h2 {
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+      line-height: 1.3;
+    }
+
+    .article-row-content p {
+      font-size: 0.96875rem;
+      color: var(--rl-text-muted);
+      margin-bottom: 0.75rem;
+      line-height: 1.55;
+    }
+
+    .article-status {
+      font-size: 0.8125rem;
+      font-weight: 500;
+      color: var(--rl-text-subtle);
+    }
+
+    @media (max-width: 768px) {
+      .article-row {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding: 22px 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ======================================================================
+       HEADER INSTITUCIONAL (Frosted Glass)
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo-brand" aria-label="Rozin & Lamounier — Página Inicial">
+        <img src="logo.png" alt="Rozin & Lamounier — Engenharia, Laudos e Perícias" width="160" height="32" />
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação Principal">
+        <a href="a-rozin-lamounier.html" class="nav-link">A Empresa</a>
+
+        <div class="nav-item-dropdown">
+          <span class="nav-link dropdown-trigger" tabindex="0" role="button" aria-expanded="false">
+            Engenharia &amp; Laudos
+            <svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M1 1L5 5L9 1" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <div class="dropdown-menu" role="menu">
+            <a href="pericias-de-engenharia.html" class="dropdown-item" role="menuitem">
+              Perícias de Engenharia
+              <span class="dropdown-item-desc">Atuação judicial e extrajudicial</span>
+            </a>
+            <a href="assistencia-tecnica-judicial.html" class="dropdown-item" role="menuitem">
+              Assistência Técnica Judicial
+              <span class="dropdown-item-desc">Apoio a advogados e contencioso</span>
+            </a>
+            <a href="laudo-icms-energia.html" class="dropdown-item" role="menuitem">
+              Laudos para Crédito de ICMS
+              <span class="dropdown-item-desc">Inventário técnico de cargas elétricas</span>
+            </a>
+            <a href="laudo-danos-eletricos.html" class="dropdown-item" role="menuitem">
+              Laudos de Danos Elétricos
+              <span class="dropdown-item-desc">Análise técnica de falhas e sinistros</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="licitacoes-mercado-publico.html" class="nav-link">Mercado Público</a>
+        <a href="artigos.html" class="nav-link active">Artigos</a>
+        <a href="contato.html" class="btn btn-outline" style="padding: 6px 18px; font-size: 0.8125rem;">Contato</a>
+      </nav>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menu de navegação" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Gaveta Mobile -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Menu móvel">
+    <a href="a-rozin-lamounier.html" class="mobile-nav-link">A Empresa</a>
+    <div class="mobile-submenu-title">Engenharia &amp; Laudos</div>
+    <a href="pericias-de-engenharia.html" class="mobile-submenu-item">Perícias de Engenharia</a>
+    <a href="assistencia-tecnica-judicial.html" class="mobile-submenu-item">Assistência Técnica Judicial</a>
+    <a href="laudo-icms-energia.html" class="mobile-submenu-item">Laudos para Crédito de ICMS</a>
+    <a href="laudo-danos-eletricos.html" class="mobile-submenu-item">Laudos de Danos Elétricos</a>
+    <a href="licitacoes-mercado-publico.html" class="mobile-nav-link" style="margin-top: 8px;">Mercado Público</a>
+    <a href="artigos.html" class="mobile-nav-link">Artigos</a>
+    <a href="contato.html" class="mobile-nav-link">Contato</a>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ======================================================================
+         HERO EDITORIAL (Tipográfico)
+         ====================================================================== -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Navegação estrutural">
+          <a href="index.html">Início</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Artigos</span>
+        </nav>
+
+        <span class="eyebrow">Publicações e Critérios Técnicos</span>
+        <h1>Artigos e conteúdos técnicos</h1>
+        <p class="lead">Análises, orientações e conteúdos técnicos sobre engenharia, perícias, laudos e questões relacionadas à atuação profissional.</p>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         ÍNDICE EDITORIAL COM FILTROS POR CATEGORIA
+         ====================================================================== -->
+    <section class="section">
+      <div class="container">
+
+        <div class="filter-bar" role="tablist" aria-label="Filtrar artigos por categoria">
+          <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">Todas as categorias (15)</button>
+          <button class="filter-btn" data-filter="pericias" role="tab" aria-selected="false">Perícias de Engenharia (4)</button>
+          <button class="filter-btn" data-filter="assistencia" role="tab" aria-selected="false">Assistência Técnica Judicial (4)</button>
+          <button class="filter-btn" data-filter="danos" role="tab" aria-selected="false">Laudos de Danos Elétricos (2)</button>
+          <button class="filter-btn" data-filter="icms" role="tab" aria-selected="false">Crédito de ICMS (5)</button>
+        </div>
+
+        <div class="article-list-editorial" id="article-list">
+
+          <!-- PERÍCIAS DE ENGENHARIA (4) -->
+          <article class="article-row" data-category="pericias">
+            <div class="article-row-cat">Perícias de Engenharia</div>
+            <div class="article-row-content">
+              <h2>O perito judicial em engenharia elétrica e as regras do CPC</h2>
+              <p>Aspectos normativos, dever de imparcialidade, equidistância das partes e requisitos técnicos aplicáveis à produção da prova pericial em juízo.</p>
+              <a class="link-chevron" href="artigos/pericia-perito-cpc.html">Ler artigo completo →</a>
+            </div>
+          </article>
+
+          <article class="article-row" data-category="pericias">
+            <div class="article-row-cat">Perícias de Engenharia</div>
+            <div class="article-row-content">
+              <h2>Cadastro e nomeação de peritos judiciais: o que prevê o CPC</h2>
+              <p>Critérios de cadastro profissional em tribunais, habilitação técnica e funcionamento da nomeação pelo juízo competente.</p>
+              <a class="link-chevron" href="artigos/pericia-nomeacao.html">Ler artigo completo →</a>
+            </div>
+          </article>
+
+          <article class="article-row" data-category="pericias">
+            <div class="article-row-cat">Perícias de Engenharia</div>
+            <div class="article-row-content">
+              <h2>A perícia extrajudicial pode ajudar a prevenir conflitos?</h2>
+              <p>Como vistorias cautelares e constatações técnicas prévias contribuem para documentar fatos e subsidiar negociações antes de um litígio.</p>
+              <a class="link-chevron" href="artigos/pericia-extrajudicial.html">Ler artigo completo →</a>
+            </div>
+          </article>
+
+          <article class="article-row" data-category="pericias">
+            <div class="article-row-cat">Perícias de Engenharia</div>
+            <div class="article-row-content">
+              <h2>Preservação de evidências em perícias de engenharia</h2>
+              <p>Cuidados com a cadeia de custódia, registros fotográficos e integridade de vestígios técnicos em ocorrências de engenharia elétrica.</p>
+              <a class="link-chevron" href="artigos/pericia-cadeia-custodia.html">Ler artigo completo →</a>
+            </div>
+          </article>
+
+          <!-- ASSISTÊNCIA TÉCNICA JUDICIAL (4) -->
+          <article class="article-row" data-category="assistencia">
+            <div class="article-row-cat">Assistência Técnica Judicial</div>
+            <div class="article-row-content">
+              <h2>Como o engenheiro assistente técnico trabalha com o advogado</h2>
+              <p>A interlocução entre a análise técnica de engenharia e a condução jurídica do processo na formulação de quesitos e pareceres.</p>
+              <a class="link-chevron" href="artigos/asst-engenheiro-advogado.html">Ler artigo completo →</a>
+            </div>
+          </article>
+
+          <article class="article-row" data-category="assistencia">
+            <div class="article-row-cat">Assistência Técnica Judicial</div>
+            <div class="article-row-content">
+              <h2>Como questionar tecnicamente um laudo pericial</h2>
+              <p>Critérios técnicos objetivos para analisar premissas, dados e conclusões de um laudo oficial e fundamentar manifestações divergentes.</p>
+              <a class="link-chevron" href="artigos/asst-impugnar-laudo.html">Ler artigo completo →</a>
+            </div>
+          </article>
+
+          <article class="article-row" data-category="assistencia">
+            <div class="article-row-cat">Assistência Técnica Judicial</div>
+            <div class="article-row-content">
+              <h2>O que observar durante uma vistoria pericial</h2>
+              <p>Aspectos relevantes no acompanhamento de diligências de campo, registro de condições observadas e esclarecimentos técnicos.</p>
+              <a class="link-chevron" href="artigos/asst-vistoria.html">Ler artigo completo →</a>
+            </div>
+          </article>
+
+          <article class="article-row" data-category="assistencia">
+            <div class="article-row-cat">Assistência Técnica Judicial</div>
+            <div class="article-row-content">
+              <h2>TOI de energia: análise técnica e contestação</h2>
+              <p>Exame de documentos, registros da concessionária e coerência técnica em Termos de Ocorrência e Inspeção na esfera administrativa ou judicial.</p>
+              <a class="link-chevron" href="artigos/asst-contestacao-toi.html">Ler artigo completo →</a>
+            </div>
+          </article>
+
+          <!-- LAUDOS DE DANOS ELÉTRICOS (2) -->
+          <article class="article-row" data-category="danos">
+            <div class="article-row-cat">Laudos de Danos Elétricos</div>
+            <div class="article-row-content">
+              <h2>Danos elétricos: como avaliar o ressarcimento pela distribuidora</h2>
+              <p>Critérios técnicos para apuração de vínculo com eventos na rede, preservação de equipamentos e regras aplicáveis da Resolução ANEEL nº 1.000/2021.</p>
+              <a class="link-chevron" href="artigos/asst-ressarcimento-aneel.html">Ler artigo completo →</a>
+            </div>
+          </article>
+
+          <article class="article-row" data-category="danos">
+            <div class="article-row-cat">Laudos de Danos Elétricos</div>
+            <div class="article-row-content">
+              <h2>Queima de equipamentos industriais e possíveis sobretensões</h2>
+              <p>Investigação técnica de falhas em equipamentos, distinção entre fenômenos elétricos e causas internas conforme as evidências disponíveis.</p>
+              <a class="link-chevron" href="artigos/pericia-sobretensoes.html">Ler artigo completo →</a>
+            </div>
+          </article>
+
+          <!-- CRÉDITO DE ICMS SOBRE ENERGIA ELÉTRICA (5) -->
+          <article class="article-row" data-category="icms">
+            <div class="article-row-cat">Crédito de ICMS sobre Energia Elétrica</div>
+            <div class="article-row-content">
+              <h2>Laudo técnico para análise de ICMS sobre energia elétrica</h2>
+              <p>Inventário e classificação técnica de cargas em estabelecimentos industriais para subsidiar a área fiscal e contábil.</p>
+              <a class="link-chevron" href="artigos/laudo-icms-energia.html">Ler artigo completo →</a>
+            </div>
+          </article>
+
+          <article class="article-row" data-category="icms">
+            <div class="article-row-cat">Crédito de ICMS sobre Energia Elétrica</div>
+            <div class="article-row-content">
+              <h2>Crédito de ICMS sobre energia elétrica: quem pode ter direito?</h2>
+              <p>Visão geral sobre a relação entre atividades de industrialização e os critérios técnicos documentados para análise tributária.</p>
+              <a class="link-chevron" href="artigos/laudo-quem-tem-direito-icms.html">Ler artigo completo →</a>
+            </div>
+          </article>
+
+          <article class="article-row" data-category="icms">
+            <div class="article-row-cat">Crédito de ICMS sobre Energia Elétrica</div>
+            <div class="article-row-content">
+              <h2>Laudo estático e dinâmico de ICMS: diferenças</h2>
+              <p>Quando a análise adota retrato representativo da operação ou considera variações sazonais e operacionais ao longo do período.</p>
+              <a class="link-chevron" href="artigos/laudo-estatico-dinamico-icms.html">Ler artigo completo →</a>
+            </div>
+          </article>
+
+          <article class="article-row" data-category="icms">
+            <div class="article-row-cat">Crédito de ICMS sobre Energia Elétrica</div>
+            <div class="article-row-content">
+              <h2>Créditos de ICMS de períodos anteriores: análise técnica</h2>
+              <p>Organização documental e levantamento histórico de cargas para subsidiar a avaliação fiscal de períodos pretéritos.</p>
+              <a class="link-chevron" href="artigos/laudo-recuperacao-retroativa.html">Ler artigo completo →</a>
+            </div>
+          </article>
+
+          <article class="article-row" data-category="icms">
+            <div class="article-row-cat">Crédito de ICMS sobre Energia Elétrica</div>
+            <div class="article-row-content">
+              <h2>Quando revisar o laudo técnico de ICMS</h2>
+              <p>Alterações no parque fabril, inclusão de novas linhas produtivas ou mudanças operacionais que justificam a atualização do inventário.</p>
+              <a class="link-chevron" href="artigos/laudo-atualizacao.html">Ler artigo completo →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         CONTATO TÉCNICO
+         ====================================================================== -->
+    <section class="section section--dark">
+      <div class="container">
+        <div class="market-grid">
+          <div>
+            <span class="eyebrow eyebrow--light">Atendimento Técnico</span>
+            <h2>Dúvidas sobre algum tema técnico?</h2>
+            <p>Para solicitações de laudos, perícias extrajudiciais ou assistência técnica em demandas de engenharia elétrica, entre em contato diretamente com o núcleo técnico.</p>
+          </div>
+
+          <div class="market-contact-box">
+            <h3>Engenharia &amp; Serviços Técnicos</h3>
+            <p>Atendimento direto para avaliação preliminar de escopo e documentação.</p>
+            <div class="market-contact-details">
+              <div class="market-contact-role">Responsável Técnico</div>
+              <div class="market-contact-name">Eng. Paulo Rozin</div>
+              <div class="market-contact-info" style="margin-top: 8px;">
+                <a href="mailto:engenharia@rozinlamounier.com.br" style="color: #FFFFFF; text-decoration: underline;">engenharia@rozinlamounier.com.br</a>
+              </div>
+              <div class="market-contact-info" style="margin-top: 4px;">
+                <a href="https://wa.me/5543996437025" target="_blank" rel="noopener" style="color: #5CD6D0;">WhatsApp: (43) 99643-7025</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================
+       RODAPÉ INSTITUCIONAL
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="logo.png" alt="Rozin & Lamounier" width="150" height="28" style="opacity: 0.9;" />
+          <p>Rozin &amp; Lamounier Ltda.<br>CNPJ: 59.746.775/0001-53</p>
+          <p style="font-size: 0.75rem; color: var(--rl-text-subtle);">Engenharia legal, laudos técnicos, assistência técnica judicial e atuação em contratações públicas.</p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Engenharia &amp; Laudos</div>
+          <ul class="footer-links">
+            <li><a href="pericias-de-engenharia.html">Perícias de Engenharia</a></li>
+            <li><a href="assistencia-tecnica-judicial.html">Assistência Técnica Judicial</a></li>
+            <li><a href="laudo-icms-energia.html">Laudos para Crédito de ICMS</a></li>
+            <li><a href="laudo-danos-eletricos.html">Laudos de Danos Elétricos</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Institucional</div>
+          <ul class="footer-links">
+            <li><a href="a-rozin-lamounier.html">A Empresa</a></li>
+            <li><a href="licitacoes-mercado-publico.html">Mercado Público</a></li>
+            <li><a href="artigos.html">Artigos Técnicos</a></li>
+            <li><a href="contato.html">Canais de Contato</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Responsável Técnico</div>
+          <p style="margin-bottom: 6px; color: var(--rl-black); font-weight: 500;">Eng. Paulo Rozin</p>
+          <p style="font-size: 0.75rem; margin-bottom: 4px;">Engenheiro Eletricista</p>
+          <p style="font-size: 0.75rem; margin-bottom: 12px;">CREA-PR 217536/D</p>
+          <p style="font-size: 0.75rem; color: var(--rl-text-subtle);">Atuação em perícias judiciais mediante nomeação pelos juízos competentes.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-disclaimer">
+          A atuação como perito judicial é exercida pessoalmente pelo engenheiro responsável na condição de pessoa física, mediante nomeação por juízos e tribunais. A Rozin &amp; Lamounier Ltda. atua em serviços técnicos de engenharia, assistência técnica às partes em processos e apoio a empresas privadas em procedimentos licitatórios.
+        </div>
+        <div>
+          © 2026 Rozin &amp; Lamounier Ltda. Todos os direitos reservados.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      // Menu Mobile
+      const toggleBtn = document.getElementById('mobile-toggle');
+      const mobileNav = document.getElementById('mobile-nav');
+      if (toggleBtn && mobileNav) {
+        toggleBtn.addEventListener('click', function() {
+          const isOpen = mobileNav.classList.toggle('is-open');
+          toggleBtn.setAttribute('aria-expanded', isOpen);
+          document.body.style.overflow = isOpen ? 'hidden' : '';
+        });
+      }
+
+      // Filtro de Categorias
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const articleRows = document.querySelectorAll('.article-row');
+
+      filterBtns.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          const target = btn.getAttribute('data-filter');
+
+          filterBtns.forEach(function(b) {
+            b.classList.remove('is-active');
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('is-active');
+          btn.setAttribute('aria-selected', 'true');
+
+          articleRows.forEach(function(row) {
+            if (target === 'all' || row.getAttribute('data-category') === target) {
+              row.removeAttribute('hidden');
+            } else {
+              row.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>
