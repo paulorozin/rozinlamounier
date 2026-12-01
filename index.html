@@ -2,133 +2,492 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Rozin & Lamounier Ltda</title>
-  <meta name="description" content="Rozin & Lamounier Ltda. Atua na prestação de serviços como laudos técnicos para crédito de ICMS e perícias judiciais e extrajudiciais nas áreas de engenharia elétrica e telecomunicações, além do fornecimento de produtos para o setor público por meio de licitações (B2G). Comprometimento, ética e qualidade técnica são os pilares que sustentam nosso trabalho.">
-  <meta name="keywords" content="Laudo, Perícia Judicial, Perícia Extrajudicial, Engenharia técnica, Engenharia elétrica, Eletrônica, Vendas governamentais, Licitações e Contratos, B2G, Vendas para o Setor Público, Crédito de ICMS, Projeto, Consultoria, Arapongas, Apucarana, Sabáudia, Astorga, Rolândia, Cambé, Londrina, Ibiporã, Maringá, Campo Mourão, Ponta Grossa, Cascavel, Paraná, Brasil">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rozin & Lamounier — Engenharia, Laudos e Perícias</title>
+  <meta name="description" content="Engenharia legal, perícias judiciais e extrajudiciais, assistência técnica processual, laudos técnicos de ICMS e apoio estratégico no mercado de contratações públicas." />
+  <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://rozinlamounier.com.br/" />
-  <link rel="icon" type="image/png" href="favicon.ico">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background: #fff;
-      color: #222;
-      margin: 0;
-      padding: 0;
-      text-align: center;
-    }
-    header {
-      margin-top: 20px;
-    }
-    .logo {
-      max-width: 300px;
-      margin-bottom: 2px;
-    }
-    h1 {
-      font-size: 1.4rem;
-      margin: 0.2em 0;
-      font-weight: bold;
-    }
-    p.slogan {
-      font-size: 1.30rem;
-      color: #555;
-      margin: 0.5em 0 2em;
-    }
-    .contact {
-      font-size: 1.1rem;
-      margin-bottom: 30px;
-    }
-    .contact h2 {
-      font-size: 1.2rem;
-      margin-bottom: 0.5em;
-      color: #222;
-    }
-    .contact-columns {
-      display: flex;
-      justify-content: center;
-      gap: 60px;
-      flex-wrap: wrap;
-      text-align: left;
-    }
-    .contact-col {
-      min-width: 220px;
-    }
-    .contact p {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin: 0.4em 0;
-    }
-    .contact i {
-      min-width: 22px;
-      text-align: center;
-    }
-    .contact i.fa-whatsapp {
-      color: #25D366;
-      font-size: 1.3em;
-    }
-    .contact i.fa-envelope {
-      color: #000;
-    }
-    .contact a {
-      color: #000000;
-      text-decoration: none;
-      transition: color 0.3s, text-decoration 0.3s;
-    }
-    .contact a:hover {
-      color: #25D366;
-      text-decoration: underline;
-    }
-    footer {
-      font-size: 0.9rem;
-      color: #888;
-      margin-bottom: 15px;
-    }
 
-    @media (max-width: 600px) {
-      h1 {
-        font-size: 1.2rem;
+  <!-- Open Graph -->
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Rozin & Lamounier — Engenharia, Laudos e Perícias" />
+  <meta property="og:description" content="Engenharia legal, perícias, assistência técnica processual, laudos de ICMS e apoio estratégico em contratações públicas." />
+  <meta property="og:url" content="https://rozinlamounier.com.br/" />
+  <meta property="og:site_name" content="Rozin & Lamounier" />
+  <meta property="og:image" content="https://rozinlamounier.com.br/logo.png" />
+
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+
+  <!-- Tipografia Inter & Design System -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://rozinlamounier.com.br/#organization",
+        "name": "Rozin & Lamounier Ltda.",
+        "alternateName": "Rozin & Lamounier — Engenharia, Laudos e Perícias",
+        "url": "https://rozinlamounier.com.br/",
+        "logo": "https://rozinlamounier.com.br/logo.png",
+        "taxID": "59.746.775/0001-53",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "telephone": "+55-43-99603-4467",
+            "contactType": "sales",
+            "availableLanguage": "Portuguese"
+          },
+          {
+            "@type": "ContactPoint",
+            "telephone": "+55-43-99643-7025",
+            "contactType": "technical support",
+            "availableLanguage": "Portuguese"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://rozinlamounier.com.br/#person",
+        "name": "Paulo Rozin",
+        "jobTitle": "Engenheiro Eletricista",
+        "hasCredential": "CREA-PR 217536/D"
       }
-      p.slogan {
-        font-size: 1rem;
-      }
-      .contact {
-        font-size: 1rem;
-      }
-      .contact h2 {
-        font-size: 1.1rem;
-      }
-      footer {
-        font-size: 0.8rem;
-      }
-    }
-  </style>
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header>
-    <img src="logo.png" alt="Logo Rozin & Lamounier Ltda" class="logo" />
-    <p class="slogan">Engenharia Técnica e Soluções para o Setor Público</p>
+
+  <!-- ======================================================================
+       HEADER INSTITUCIONAL (Frosted Glass)
+       ====================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo-brand" aria-label="Rozin & Lamounier — Página Inicial">
+        <img src="logo.png" alt="Rozin & Lamounier — Engenharia, Laudos e Perícias" width="160" height="32" />
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação Principal">
+        <a href="a-rozin-lamounier.html" class="nav-link">A Empresa</a>
+
+        <div class="nav-item-dropdown">
+          <span class="nav-link dropdown-trigger" tabindex="0" role="button" aria-expanded="false">
+            Engenharia &amp; Laudos
+            <svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M1 1L5 5L9 1" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <div class="dropdown-menu" role="menu">
+            <a href="pericias-de-engenharia.html" class="dropdown-item" role="menuitem">
+              Perícias de Engenharia
+              <span class="dropdown-item-desc">Atuação judicial e extrajudicial</span>
+            </a>
+            <a href="assistencia-tecnica-judicial.html" class="dropdown-item" role="menuitem">
+              Assistência Técnica Judicial
+              <span class="dropdown-item-desc">Apoio a advogados e contencioso</span>
+            </a>
+            <a href="laudo-icms-energia.html" class="dropdown-item" role="menuitem">
+              Laudos para Crédito de ICMS
+              <span class="dropdown-item-desc">Classificação de cargas fabris</span>
+            </a>
+            <a href="laudo-danos-eletricos.html" class="dropdown-item" role="menuitem">
+              Laudos de Danos Elétricos
+              <span class="dropdown-item-desc">Análise técnica de falhas e sinistros</span>
+            </a>
+          </div>
+        </div>
+
+        <a href="licitacoes-mercado-publico.html" class="nav-link">Mercado Público</a>
+        <a href="artigos.html" class="nav-link">Artigos</a>
+        <a href="contato.html" class="btn btn-outline" style="padding: 6px 18px; font-size: 0.8125rem;">Contato</a>
+      </nav>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menu de navegação" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
   </header>
 
-  <section class="contact">
-       <div class="contact-columns">
-      <div class="contact-col">
-        <strong>Comercial:</strong>
-        <p><i class="fas fa-envelope"></i><a href="mailto:comercial@rozinlamounier.com.br">comercial@rozinlamounier.com.br</a></p>
-        <p><i class="fab fa-whatsapp"></i><a href="https://wa.me/5543996034467" target="_blank" rel="noopener">(43) 99603-4467</a></p>
+  <!-- Gaveta Mobile -->
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Menu móvel">
+    <a href="a-rozin-lamounier.html" class="mobile-nav-link">A Empresa</a>
+    <div class="mobile-submenu-title">Engenharia &amp; Laudos</div>
+    <a href="pericias-de-engenharia.html" class="mobile-submenu-item">Perícias de Engenharia</a>
+    <a href="assistencia-tecnica-judicial.html" class="mobile-submenu-item">Assistência Técnica Judicial</a>
+    <a href="laudo-icms-energia.html" class="mobile-submenu-item">Laudos para Crédito de ICMS</a>
+    <a href="laudo-danos-eletricos.html" class="mobile-submenu-item">Laudos de Danos Elétricos</a>
+    <a href="licitacoes-mercado-publico.html" class="mobile-nav-link" style="margin-top: 8px;">Mercado Público</a>
+    <a href="artigos.html" class="mobile-nav-link">Artigos</a>
+    <a href="contato.html" class="mobile-nav-link">Contato</a>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ======================================================================
+         1. HERO INTEGRADO (Composição 2 Colunas Apple/Cisco)
+         ====================================================================== -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <span class="eyebrow">Engenharia, Laudos e Perícias</span>
+            <h1>Rigor técnico em engenharia.<br>Critério em cada análise.</h1>
+            <p class="lead">Engenharia legal, perícias, laudos técnicos fundamentados e apoio estratégico a empresas privadas no mercado de contratações públicas.</p>
+            
+            <div class="hero-actions">
+              <a href="#atuacao-tecnica" class="btn btn-primary">Áreas de Engenharia</a>
+              <a href="licitacoes-mercado-publico.html" class="link-chevron">
+                Atuação no mercado público
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-media">
+            <figure class="hero-visual">
+              <img src="https://images.pexels.com/photos/33706880/pexels-photo-33706880.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Painel elétrico industrial de comando e distribuição" width="1400" height="900" loading="eager" />
+              <figcaption class="hero-visual-caption">
+                <span>Infraestrutura elétrica e sistemas sob análise técnica</span>
+                <strong>R&amp;L Engenharia</strong>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
       </div>
-      <div class="contact-col">
-        <strong>Engenharia:</strong>
-        <p><i class="fas fa-envelope"></i><a href="mailto:engenharia@rozinlamounier.com.br">engenharia@rozinlamounier.com.br</a></p>
-        <p><i class="fab fa-whatsapp"></i><a href="https://wa.me/5543996437025" target="_blank" rel="noopener">(43) 99643-7025</a></p>
+    </section>
+
+    <!-- ======================================================================
+         2. NARRATIVA INSTITUCIONAL — STATEMENT EDITORIAL
+         ====================================================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="statement-grid">
+          <div class="statement-quote">
+            Independência técnica a serviço da precisão dos fatos e da segurança das decisões.
+          </div>
+          <div class="statement-text">
+            <p>A <strong>Rozin &amp; Lamounier</strong> atua na interface entre o conhecimento especializado da engenharia e as exigências do ambiente empresarial, jurídico e institucional.</p>
+            <p>Com estrutura dedicada à elaboração de laudos periciais, assistência técnica em litígios judiciais e suporte a empresas privadas em certames governamentais, cada trabalho é conduzido com fundamentação técnica, observância às normas aplicáveis e objetividade documental.</p>
+            <p style="margin-top: 1.25rem; margin-bottom: 0;">
+              <a href="a-rozin-lamounier.html" class="link-chevron">
+                Saiba mais sobre a Rozin &amp; Lamounier
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. ÁREAS DE ENGENHARIA & LAUDOS — APRESENTAÇÃO LINEAR EDITORIAL
+         ====================================================================== -->
+    <section class="section section--alt section--border-top" id="atuacao-tecnica">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow">Engenharia Especializada</span>
+            <h2 style="margin-bottom: 0;">Áreas de atuação técnica</h2>
+          </div>
+          <p class="lead" style="margin-bottom: 0; max-width: 420px; font-size: 1.05rem;">Soluções fundamentadas para empresas, indústrias e profissionais do Direito.</p>
+        </div>
+
+        <div class="editorial-list">
+          
+          <!-- Item 01 -->
+          <article class="editorial-item">
+            <div class="editorial-num">01</div>
+            <h3 class="editorial-title">Perícias de Engenharia</h3>
+            <div class="editorial-body">
+              <p>Atuação em perícias judiciais — exercida pessoalmente pelo engenheiro como pessoa física, mediante nomeação judicial — e perícias extrajudiciais para instrução técnica, verificação de conformidades e preservação de evidências.</p>
+              <a href="pericias-de-engenharia.html" class="link-chevron">
+                Explorar perícias
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Item 02 -->
+          <article class="editorial-item">
+            <div class="editorial-num">02</div>
+            <h3 class="editorial-title">Assistência Técnica Judicial</h3>
+            <div class="editorial-body">
+              <p>Apoio técnico especializado a advogados e empresas em processos cíveis e empresariais: formulação de quesitos estratégicos, acompanhamento presencial de vistorias e elaboração de pareceres técnicos fundamentados.</p>
+              <a href="assistencia-tecnica-judicial.html" class="link-chevron">
+                Explorar assistência técnica
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Item 03 -->
+          <article class="editorial-item">
+            <div class="editorial-num">03</div>
+            <h3 class="editorial-title">Laudos para Crédito de ICMS</h3>
+            <div class="editorial-body">
+              <p>Levantamento e inventário técnico de cargas em instalações fabris, com classificação técnica documentada entre energia consumida no processo de industrialização e em atividades não produtivas, com emissão de ART.</p>
+              <a href="laudo-icms-energia.html" class="link-chevron">
+                Explorar laudo ICMS
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Item 04 -->
+          <article class="editorial-item">
+            <div class="editorial-num">04</div>
+            <h3 class="editorial-title">Laudos de Danos Elétricos</h3>
+            <div class="editorial-body">
+              <p>Inspeção técnica em equipamentos, instalações e sistemas eletrônicos atingidos por sinistros, analisando a possibilidade de estabelecimento de nexo causal conforme os elementos probatórios disponíveis no caso concreto.</p>
+              <a href="laudo-danos-eletricos.html" class="link-chevron">
+                Explorar laudos de danos
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. MERCADO PÚBLICO — FAIXA ESCURA DE ALTO IMPACTO
+         ====================================================================== -->
+    <section class="section section--dark">
+      <div class="container">
+        <div class="market-grid">
+          <div>
+            <span class="eyebrow eyebrow--light">Mercado Governamental</span>
+            <h2>Atuação e apoio a empresas privadas em contratações públicas</h2>
+            <p>O fornecimento para órgãos públicos representa uma alternativa concreta de expansão comercial para empresas de diversos portes. A Rozin &amp; Lamounier participa diretamente de procedimentos licitatórios e oferece suporte técnico e operacional a empresas interessadas em ingressar ou estruturar sua presença nesse mercado.</p>
+            
+            <ul class="market-scope-list">
+              <li>Identificação criteriosa de oportunidades de fornecimento em editais</li>
+              <li>Análise detalhada de requisitos técnicos, termos de referência e habilitação</li>
+              <li>Apoio comercial e suporte operacional durante a sessão de disputa</li>
+              <li>Estruturação e organização de procedimentos licitatórios competitivos</li>
+              <li>Possibilidade de representação comercial ou institucional, mediante prévia formalização</li>
+            </ul>
+
+            <div style="margin-top: 2rem;">
+              <a href="licitacoes-mercado-publico.html" class="btn btn-light">Conhecer o escopo de atuação</a>
+            </div>
+          </div>
+
+          <div class="market-contact-box">
+            <h3>Relacionamento Comercial</h3>
+            <p>Dúvidas sobre viabilidade de fornecimento, análise de editais e estruturação de parcerias comerciais são atendidas diretamente pelo núcleo de licitações da R&amp;L.</p>
+            <div class="market-contact-details">
+              <div class="market-contact-role">Comercial &amp; Licitações</div>
+              <div class="market-contact-name">Cássia</div>
+              <div class="market-contact-info">comercial@rozinlamounier.com.br</div>
+              <div class="market-contact-info">(43) 99603-4467</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. RESPONSABILIDADE TÉCNICA
+         ====================================================================== -->
+    <section class="section section--profile">
+      <div class="container">
+        <div class="profile-box">
+          <span class="eyebrow">Direção Técnica</span>
+          <h2 class="profile-name">Eng. Paulo Rozin</h2>
+          <div class="profile-title">Engenheiro Eletricista com ênfase em Telecomunicações</div>
+          
+          <div class="profile-meta">
+            <span>CREA-PR 217536/D</span>
+            <span>·</span>
+            <span>Atuação em Perícias Judiciais</span>
+            <span>·</span>
+            <span>Cadastro Profissional em Tribunais</span>
+          </div>
+
+          <p class="profile-note">
+            A atuação como perito judicial decorre de designação direta pelas varas e juízos competentes, sendo exercida em caráter pessoal pelo engenheiro responsável, como pessoa física. A Rozin &amp; Lamounier Ltda. fornece a estrutura institucional para a prestação de serviços de engenharia, assistência técnica processual e laudos técnicos especializados.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. ARTIGOS EM DESTAQUE
+         ====================================================================== -->
+    <section class="section section--alt section--border-top">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow">Publicações Técnicas</span>
+            <h2 style="margin-bottom: 0;">Artigos e fundamentação</h2>
+          </div>
+          <a href="artigos.html" class="link-chevron">
+            Acessar todos os artigos
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </a>
+        </div>
+
+        <div class="articles-grid">
+          <article class="article-entry">
+            <span class="article-category">Perícias Judiciais</span>
+            <h3 class="article-title"><a href="artigos.html">O papel e os deveres do Perito Judicial sob as diretrizes do CPC</a></h3>
+            <p class="article-summary">Aspectos normativos, equidistância das partes e rigor metodológico exigidos na confecção da prova pericial em juízo.</p>
+            <a href="artigos.html" class="link-chevron" style="font-size: 0.875rem;">Ler artigo →</a>
+          </article>
+
+          <article class="article-entry">
+            <span class="article-category">Assistência Técnica</span>
+            <h3 class="article-title"><a href="artigos.html">Atuação do assistente técnico na formulação e impugnação de quesitos</a></h3>
+            <p class="article-summary">Como a interlocução entre o engenheiro assistente e o corpo jurídico fortalece a instrução probatória do processo.</p>
+            <a href="artigos.html" class="link-chevron" style="font-size: 0.875rem;">Ler artigo →</a>
+          </article>
+
+          <article class="article-entry">
+            <span class="article-category">Crédito de ICMS</span>
+            <h3 class="article-title"><a href="artigos.html">Classificação de cargas industriais para apropriação de ICMS</a></h3>
+            <p class="article-summary">Critérios de inventário técnico e distinção documental entre energia de produção e consumo administrativo em indústrias.</p>
+            <a href="artigos.html" class="link-chevron" style="font-size: 0.875rem;">Ler artigo →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. CONTATO INSTITUCIONAL ROTEADO
+         ====================================================================== -->
+    <section class="section section--border-top" id="contato">
+      <div class="container">
+        <span class="eyebrow">Atendimento Especializado</span>
+        <h2>Canais de contato</h2>
+        <p class="lead">Direcione sua solicitação diretamente ao responsável pela área de interesse.</p>
+
+        <div class="contact-routing-grid">
+          
+          <div class="routing-card">
+            <div>
+              <div class="routing-role">Comercial &amp; Licitações</div>
+              <div class="routing-name">Cássia</div>
+              <div class="routing-desc">Atendimento a empresas privadas, análise de editais públicos e estruturação de parcerias comerciais.</div>
+            </div>
+            <div class="routing-channels">
+              <div class="routing-channel-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                <a href="mailto:comercial@rozinlamounier.com.br">comercial@rozinlamounier.com.br</a>
+              </div>
+              <div class="routing-channel-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <a href="https://wa.me/5543996034467" target="_blank" rel="noopener">(43) 99603-4467</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="routing-card">
+            <div>
+              <div class="routing-role">Engenharia &amp; Serviços Técnicos</div>
+              <div class="routing-name">Eng. Paulo Rozin</div>
+              <div class="routing-desc">Demandas de engenharia pericial, assistência processual judicial, laudos técnicos de ICMS e danos elétricos.</div>
+            </div>
+            <div class="routing-channels">
+              <div class="routing-channel-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                <a href="mailto:engenharia@rozinlamounier.com.br">engenharia@rozinlamounier.com.br</a>
+              </div>
+              <div class="routing-channel-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <a href="https://wa.me/5543996437025" target="_blank" rel="noopener">(43) 99643-7025</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================
+       RODAPÉ INSTITUCIONAL
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="logo.png" alt="Rozin & Lamounier" width="150" height="28" style="opacity: 0.9;" />
+          <p>Rozin &amp; Lamounier Ltda.<br>CNPJ: 59.746.775/0001-53</p>
+          <p style="font-size: 0.75rem; color: var(--rl-text-subtle);">Engenharia legal, laudos técnicos, assistência técnica judicial e atuação em contratações públicas.</p>
+        </div>
+
+        <div>
+          <div class="footer-heading">Engenharia &amp; Laudos</div>
+          <ul class="footer-links">
+            <li><a href="pericias-de-engenharia.html">Perícias de Engenharia</a></li>
+            <li><a href="assistencia-tecnica-judicial.html">Assistência Técnica Judicial</a></li>
+            <li><a href="laudo-icms-energia.html">Laudos para Crédito de ICMS</a></li>
+            <li><a href="laudo-danos-eletricos.html">Laudos de Danos Elétricos</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Institucional</div>
+          <ul class="footer-links">
+            <li><a href="a-rozin-lamounier.html">A Empresa</a></li>
+            <li><a href="licitacoes-mercado-publico.html">Mercado Público</a></li>
+            <li><a href="artigos.html">Artigos Técnicos</a></li>
+            <li><a href="contato.html">Canais de Contato</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Responsável Técnico</div>
+          <p style="margin-bottom: 6px; color: var(--rl-black); font-weight: 500;">Eng. Paulo Rozin</p>
+          <p style="font-size: 0.75rem; margin-bottom: 4px;">Engenheiro Eletricista</p>
+          <p style="font-size: 0.75rem; margin-bottom: 12px;">CREA-PR 217536/D</p>
+          <p style="font-size: 0.75rem; color: var(--rl-text-subtle);">Atuação em perícias judiciais mediante nomeação e cadastro profissional em tribunais estaduais.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-disclaimer">
+          A atuação como perito judicial é exercida pessoalmente pelo engenheiro responsável na condição de pessoa física, mediante nomeação por juízos e tribunais. A Rozin &amp; Lamounier Ltda. atua em serviços técnicos de engenharia, assistência técnica às partes em processos e apoio a empresas privadas em procedimentos licitatórios.
+        </div>
+        <div>
+          © 2026 Rozin &amp; Lamounier Ltda. Todos os direitos reservados.
+        </div>
       </div>
     </div>
-  </section>
-
-  <footer>
-    <p>© 2025 Rozin & Lamounier Ltda. Todos os direitos reservados.</p>
-    <p><strong>CNPJ:</strong> 59.746.775/0001-53</p>
   </footer>
+
+  <script>
+    (function() {
+      const toggleBtn = document.getElementById('mobile-toggle');
+      const mobileNav = document.getElementById('mobile-nav');
+      if (toggleBtn && mobileNav) {
+        toggleBtn.addEventListener('click', function() {
+          const isOpen = mobileNav.classList.toggle('is-open');
+          toggleBtn.setAttribute('aria-expanded', isOpen);
+          document.body.style.overflow = isOpen ? 'hidden' : '';
+        });
+      }
+    })();
+  </script>
+
 </body>
 </html>
