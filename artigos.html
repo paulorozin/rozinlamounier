@@ -47,11 +47,20 @@
     /* Estilos locais específicos para a listagem e filtros editoriais de artigos.html */
     .filter-bar {
       display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
+      flex-direction: column;
+      align-items: center;
       gap: 12px;
-      max-width: 900px;
+      width: 100%;
       margin: 0 auto 2.5rem;
+    }
+
+    .filter-all,
+    .filter-categories {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      width: 100%;
     }
 
     .filter-btn {
@@ -237,11 +246,15 @@
       <div class="container">
 
         <div class="filter-bar" role="tablist" aria-label="Filtrar artigos por categoria">
-          <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">Todas as categorias (15)</button>
-          <button class="filter-btn" data-filter="pericias" role="tab" aria-selected="false">Perícias de Engenharia (4)</button>
-          <button class="filter-btn" data-filter="assistencia" role="tab" aria-selected="false">Assistência Técnica Judicial (4)</button>
-          <button class="filter-btn" data-filter="danos" role="tab" aria-selected="false">Laudos de Danos Elétricos (2)</button>
-          <button class="filter-btn" data-filter="icms" role="tab" aria-selected="false">Crédito de ICMS (5)</button>
+          <div class="filter-all">
+            <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">Todas as categorias (15)</button>
+          </div>
+          <div class="filter-categories">
+            <button class="filter-btn" data-filter="pericias" role="tab" aria-selected="false">Perícias de Engenharia (4)</button>
+            <button class="filter-btn" data-filter="assistencia" role="tab" aria-selected="false">Assistência Técnica Judicial (4)</button>
+            <button class="filter-btn" data-filter="danos" role="tab" aria-selected="false">Laudos de Danos Elétricos (2)</button>
+            <button class="filter-btn" data-filter="icms" role="tab" aria-selected="false">Crédito de ICMS (5)</button>
+          </div>
         </div>
 
         <div class="article-list-editorial" id="article-list">
