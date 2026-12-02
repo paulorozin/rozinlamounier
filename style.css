@@ -273,9 +273,9 @@ a:hover {
 }
 
 .logo-brand img {
-  height: 48px;
-  width: auto;
-  max-width: 58px;
+  width: 66px;
+  height: 56px;
+  max-width: none;
   display: block;
   object-fit: contain;
 }
@@ -284,7 +284,7 @@ a:hover {
   content: "ROZIN & LAMOUNIER";
   display: block;
   color: var(--rl-black);
-  font-size: 0.875rem;
+  font-size: 0.9375rem;
   font-weight: 700;
   letter-spacing: 0.075em;
   line-height: 1.2;
@@ -961,12 +961,13 @@ a:hover {
   }
 
   .logo-brand img {
-    height: 42px;
-    max-width: 50px;
+    width: 54px;
+    height: 46px;
+    max-width: none;
   }
 
   .logo-brand::after {
-    font-size: 0.78rem;
+    font-size: 0.82rem;
     letter-spacing: 0.06em;
   }
 
@@ -1023,6 +1024,71 @@ a:hover {
 .breadcrumb span[aria-current="page"] {
   color: var(--rl-black);
   font-weight: 500;
+}
+
+
+.icms-hero-panel {
+  min-height: 330px;
+  padding: clamp(28px, 4vw, 42px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #F1F5F4;
+  border: 1px solid var(--rl-border-light);
+  border-left: 3px solid var(--rl-green);
+  border-radius: var(--radius-md);
+}
+
+.icms-hero-panel-label,
+.icms-hero-panel-foot {
+  color: var(--rl-green);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.icms-hero-panel-title {
+  margin-top: 24px;
+  color: var(--rl-black);
+  font-size: clamp(1.65rem, 2.7vw, 2.25rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
+
+.icms-hero-panel-rule {
+  width: 48px;
+  height: 2px;
+  margin: 24px 0 18px;
+  background: var(--rl-green);
+}
+
+.icms-hero-panel ul {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+  color: var(--rl-text);
+  font-size: 0.9rem;
+}
+
+.icms-hero-panel li::before {
+  content: "—";
+  margin-right: 9px;
+  color: var(--rl-green);
+}
+
+.icms-hero-panel-foot {
+  padding-top: 16px;
+  border-top: 1px solid var(--rl-border-medium);
+}
+
+@media (max-width: 960px) {
+  .icms-hero-panel {
+    min-height: 280px;
+  }
 }
 
 .page-hero-grid {
