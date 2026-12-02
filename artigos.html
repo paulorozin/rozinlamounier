@@ -48,19 +48,23 @@
     .filter-bar {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 2.5rem;
+      justify-content: center;
+      gap: 12px;
+      max-width: 900px;
+      margin: 0 auto 2.5rem;
     }
 
     .filter-btn {
       background: transparent;
       border: 1px solid var(--rl-border-medium);
       color: var(--rl-text);
-      padding: 8px 18px;
+      padding: 9px 16px;
       border-radius: var(--radius-pill);
       font-family: var(--font-family-base);
-      font-size: 0.875rem;
+      font-size: 0.8125rem;
       font-weight: 500;
+      line-height: 1.35;
+      white-space: nowrap;
       cursor: pointer;
       transition: all var(--transition-fast);
     }
